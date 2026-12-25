@@ -1,0 +1,538 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benefits and Risks</title>
+
+    <style>
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    line-height: 1.6;
+}
+
+/* Navigation */
+header {
+    padding: 20px 40px;
+    text-align: right;
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+header a:hover {
+    color: #f85606;
+}
+
+/* Banner */
+.banner {
+    background-image: url("assests/banner.jpeg");
+    background-size: cover;
+    background-position: center;
+    padding: 60px 30px;
+    min-height: 180px;
+    display: flex;
+    align-items: center;
+    border-radius: 15px;
+}
+
+.banner h1 {
+    color: white;
+    font-size: 50px;
+}
+
+.banner p {
+    color: white;
+    font-size: 30px;
+}
+
+/* Benefits Section */
+.benefits {
+    padding: 30px;
+}
+
+.benefits h1 {
+    text-align: left;
+    color: #f85606;
+    margin-bottom: 20px;
+}
+
+.benefit-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.benefit-card {
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid lightgray;
+    border-top: 4px solid #f85606;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px lightgray;
+}
+
+.benefit-card h2 {
+    color: #f85606;
+    font-size: 24px;
+}
+
+.benefit-card p {
+    color: black;
+}
+
+/* Risks Section */
+.risks {
+    padding: 30px;
+}
+
+.risks h1 {
+    color: #f85606;
+    margin-bottom: 20px;
+}
+
+.risk-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #f85606;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px lightgray;
+}
+
+.risk-card img {
+    width: 150px;
+    height: 120px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.risk-card h2 {
+    color: white;
+    font-size: 24px;
+}
+
+.risk-card p {
+    color: white;
+    font-size: 20px;
+}
+
+/* Comparison Section */
+.comparison {
+    width: 100%;
+    padding: 30px;
+    overflow-x: auto;
+}
+
+.comparison h1 {
+    color: #f85606;
+    margin-bottom: 15px;
+}
+
+.comparison table {
+    width: 100%;
+    min-width: 550px;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.comparison th {
+    background-color: #f85606;
+    color: white;
+    padding: 15px;
+}
+
+.comparison td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #f85606;
+}
+
+.comparison tr:nth-child(even) {
+    background-color: antiquewhite;
+}
+
+/* Smart Shopping Tips */
+.shopping-tips {
+    background-color: #f85606;
+    padding: 25px;
+    margin: 30px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px lightgray;
+}
+
+.shopping-tips h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.shopping-tips ul {
+    line-height: 2;
+    font-size: 20px;
+    padding-left: 30px;
+}
+
+.shopping-tips li {
+    color: white;
+}
+
+/* Tablet Responsive */
+@media (max-width: 900px) {
+
+    header {
+        padding: 20px;
+        text-align: center;
+    }
+
+    header nav {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    header a {
+        font-size: 17px;
+    }
+
+    .banner h1 {
+        font-size: 40px;
+    }
+
+    .banner p {
+        font-size: 24px;
+    }
+
+    .benefit-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .risk-card img {
+        width: 120px;
+        height: 110px;
+    }
+
+    .risk-card p {
+        font-size: 18px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    /* Navigation */
+    header {
+        padding: 15px;
+    }
+
+    header nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    header a {
+        font-size: 14px;
+    }
+
+    /* Banner */
+    .banner {
+        padding: 35px 20px;
+        min-height: 160px;
+        background-position: center;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+    .banner p {
+        font-size: 17px;
+    }
+
+    /* Benefits */
+    .benefits {
+        padding: 20px 15px;
+    }
+
+    .benefits h1,
+    .risks h1,
+    .comparison h1 {
+        font-size: 24px;
+    }
+
+    .benefit-container {
+        grid-template-columns: 1fr;
+    }
+
+    .benefit-card {
+        padding: 20px;
+    }
+
+    .benefit-card h2 {
+        font-size: 20px;
+    }
+
+    /* Risks */
+    .risks {
+        padding: 20px 15px;
+    }
+
+    .risk-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+        padding: 20px;
+        margin: 15px 0;
+    }
+
+    .risk-card img {
+        max-width: 100%;
+        height: 110px;
+    }
+
+    .risk-card h2 {
+        font-size: 20px;
+    }
+
+    .risk-card p {
+        font-size: 16px;
+    }
+
+    /* Comparison */
+    .comparison {
+        padding: 20px 15px;
+    }
+
+    .comparison th,
+    .comparison td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    /* Shopping Tips */
+    .shopping-tips {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+
+    .shopping-tips h2 {
+        font-size: 21px;
+    }
+
+    .shopping-tips ul {
+        font-size: 16px;
+        padding-left: 22px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="tutorial.html">Tutorials</a>
+            <a href="benefits.html">Benefits</a>
+            <a href="survey.html">Survey</a>
+            <a href="results.html">Results</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Banner -->
+        <section class="banner">
+            <div>
+                <h1>Benefits & Risks</h1>
+                <p>Explore the pros and cons of online shopping with Daraz</p>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+        <section class="benefits">
+
+            <h1>Benefits of Daraz</h1>
+
+            <div class="benefit-container">
+
+                <div class="benefit-card">
+                    <h2>Saves Money</h2>
+                    <p>Customers can enjoy discounts and promotional offers.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <h2>Product Variety</h2>
+                    <p>Customers can explore products from different categories.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <h2>Easy Comparison</h2>
+                    <p>Customers can compare prices and product options.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <h2>Informed Decisions</h2>
+                    <p>Customer reviews help buyers choose suitable products.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <h2>Shopping Convenience</h2>
+                    <p>Customers can browse and order products from home.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <h2>Doorstep Delivery</h2>
+                    <p>Orders can be delivered to the customer's preferred address.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Risks -->
+        <section class="risks">
+
+            <h1>Risks & Limitations of Daraz</h1>
+
+            <div class="risk-container">
+
+                <div class="risk-card">
+                    <img src="assests/product-quality.png" alt="Product quality">
+                    <div>
+                        <h2>Product Quality</h2>
+                        <p>Sometimes the customer may receive products that do not match the pictures or descriptions.</p>
+                    </div>
+                </div>
+
+                <div class="risk-card">
+                    <img src="assests/delay.png" alt="Delivery delay">
+                    <div>
+                        <h2>Delivery Delays</h2>
+                        <p>Orders may sometimes arrive later than expected due to shipping or logistics problems.</p>
+                    </div>
+                </div>
+
+                <div class="risk-card">
+                    <img src="assests/refund.png" alt="Return and refund">
+                    <div>
+                        <h2>Return and Refund Issues</h2>
+                        <p>Returning products or receiving refunds may sometimes take extra time and effort.</p>
+                    </div>
+                </div>
+
+                <div class="risk-card">
+                    <img src="assests/privacy.png" alt="Privacy risks">
+                    <div>
+                        <h2>Privacy Concerns</h2>
+                        <p>Sharing personal information online may involve privacy and security risks.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Comparison -->
+        <section class="comparison">
+
+            <h1>Daraz vs Temu: Key Differences</h1>
+
+            <table>
+
+                <tr>
+                    <th>Comparison</th>
+                    <th>Daraz</th>
+                    <th>Temu</th>
+                </tr>
+
+                <tr>
+                    <td>Main Market</td>
+                    <td>Strong focus on Pakistan and South Asia</td>
+                    <td>International marketplace</td>
+                </tr>
+
+                <tr>
+                    <td>Local Sellers</td>
+                    <td>Supports local Pakistani sellers</td>
+                    <td>More focused on cross-border shopping</td>
+                </tr>
+
+                <tr>
+                    <td>Shopping Experience</td>
+                    <td>Designed around local market needs</td>
+                    <td>Designed for international customers</td>
+                </tr>
+
+                <tr>
+                    <td>Delivery</td>
+                    <td>Local delivery options in supported areas</td>
+                    <td>International shipping may be involved</td>
+                </tr>
+
+                <tr>
+                    <td>Payment Methods</td>
+                    <td>Options suited to local markets</td>
+                    <td>Options depend on the country</td>
+                </tr>
+
+                <tr>
+                    <td>Promotions</td>
+                    <td>Local sales and promotional campaigns</td>
+                    <td>Discount-focused promotional offers</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- Smart Shopping Tips -->
+        <section class="shopping-tips">
+
+            <h2>Smart Shopping Tips</h2>
+
+            <ul>
+                <li>Always read product reviews before ordering.</li>
+                <li>Compare prices from different sellers.</li>
+                <li>Check seller ratings and product descriptions.</li>
+                <li>Use secure payment methods.</li>
+                <li>Read the return and refund policy before purchasing.</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
+
+

@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daraz Project - Home</title>
+
+    <style>
+
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f85606;
+    color: black;
+}
+
+/* Navigation */
+header {
+    padding: 20px 40px;
+    text-align: right;
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+header a:hover {
+    color: white;
+}
+
+/* Main Container */
+.main-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Left Side */
+.left-side {
+    width: 55%;
+    float: left;
+}
+
+.logo-div {
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.title {
+    font-size: 68px;
+    color: white;
+    margin: 0;
+    font-weight: bold;
+}
+
+.logo-img {
+    height: 110px;
+    max-width: 100%;
+    width: auto;
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+.welcome-p {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* Content Boxes */
+.box1,
+.box2 {
+    background-color: white;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.heading {
+    font-size: 24px;
+    color: orangered;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.bullets {
+    margin: 15px 0 0 0;
+    padding-left: 20px;
+}
+
+.bullets li {
+    margin-bottom: 12px;
+}
+
+/* Right Side */
+.right-side {
+    width: 40%;
+    float: right;
+}
+
+.pic-box {
+    background-color: white;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+.pic-box.left-shift {
+    float: left;
+}
+
+.pic-box.right-shift {
+    float: right;
+}
+
+.pic-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Clear Floats */
+.clear {
+    clear: both;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: black;
+    font-size: 15px;
+    border-top: 1px solid black;
+    margin-top: 40px;
+}
+
+/* Tablet Responsive */
+@media (max-width: 900px) {
+
+    header {
+        padding: 20px;
+        text-align: center;
+    }
+
+    header nav {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    header a {
+        font-size: 17px;
+    }
+
+    .main-container {
+        max-width: 750px;
+    }
+
+    .left-side {
+        width: 55%;
+    }
+
+    .right-side {
+        width: 40%;
+    }
+
+    .title {
+        font-size: 48px;
+    }
+
+    .logo-img {
+        height: 85px;
+    }
+
+    .pic-box img {
+        height: 170px;
+    }
+
+    .box1,
+    .box2 {
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 21px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    /* Navigation */
+    header {
+        padding: 15px;
+    }
+
+    header nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    header a {
+        font-size: 14px;
+    }
+
+    /* Main Container */
+    .main-container {
+        width: 100%;
+        margin: 15px auto;
+        padding: 0 15px;
+    }
+
+    /* Left and Right Sections */
+    .left-side,
+    .right-side {
+        width: 100%;
+        float: none;
+    }
+
+    /* Logo */
+    .logo-div {
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .title {
+        font-size: 45px;
+    }
+
+    .logo-img {
+        height: 75px;
+        max-width: 45%;
+    }
+
+    /* Welcome Text */
+    .welcome-p {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    /* Content Boxes */
+    .box1,
+    .box2 {
+        padding: 20px;
+    }
+
+    .heading {
+        font-size: 21px;
+    }
+
+    .bullets {
+        padding-left: 20px;
+    }
+
+    /* Images */
+    .right-side {
+        margin-top: 20px;
+    }
+
+    .pic-box,
+    .pic-box.left-shift,
+    .pic-box.right-shift {
+        float: none;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .pic-box img {
+        height: 200px;
+        object-fit: contain;
+    }
+
+    /* Footer */
+    footer {
+        font-size: 13px;
+        padding: 20px 10px;
+        margin-top: 25px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="tutorial.html">Tutorials</a>
+            <a href="benefits.html">Benefits</a>
+            <a href="survey.html">Survey</a>
+            <a href="results.html">Results</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-container">
+
+        <!-- Left Side -->
+        <div class="left-side">
+
+            <div class="logo-div">
+                <h1 class="title">Daraz</h1>
+                <img src="Daraz Logo.jpeg" alt="Daraz logo" class="logo-img">
+            </div>
+
+            <p class="welcome-p">
+                Welcome to our website! This website serves to help you
+                learn about the extensive features and comprehensive
+                system guides of Daraz.
+            </p>
+
+            <div class="box1">
+
+                <h2 class="heading">Introduction of Daraz</h2>
+
+                <p>
+                    Daraz is the leading e-commerce platform in South Asia,
+                    connecting millions of consumers with local and
+                    international sellers. It offers an all-in-one shopping
+                    experience featuring localized payment solutions,
+                    secure logistics, and thousands of brands right at
+                    your fingertips.
+                </p>
+
+            </div>
+
+            <div class="box2">
+
+                <h2 class="heading">Target Audience Analysis</h2>
+
+                <p>
+                    The Daraz mobile application and web platform are
+                    designed to serve a diverse group of users including:
+                </p>
+
+                <ul class="bullets">
+
+                    <li>
+                        <strong>Everyday Consumers:</strong>
+                        Who seek a safe, convenient, and reliable way to
+                        purchase household goods, electronics, and
+                        clothing online.
+                    </li>
+
+                    <li>
+                        <strong>Digital Bargain Hunters:</strong>
+                        Who want to save money through seasonal campaign
+                        sales, daily flash deals, and redeemable store
+                        vouchers.
+                    </li>
+
+                    <li>
+                        <strong>Local Entrepreneurs:</strong>
+                        And small businesses looking to set up their
+                        digital storefronts and scale their selling
+                        operations.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side Images -->
+        <div class="right-side">
+
+            <div class="pic-box left-shift">
+                <img src="Daraz img 1.jpeg"
+                     alt="E-commerce Platform Overview">
+            </div>
+
+            <div class="clear"></div>
+
+            <div class="pic-box right-shift">
+                <img src="Daraz img 2.jpeg"
+                     alt="Digital Payments">
+            </div>
+
+            <div class="clear"></div>
+
+            <div class="pic-box left-shift">
+                <img src="Daraz img 3.jpeg"
+                     alt="Logistics and Delivery">
+            </div>
+
+        </div>
+
+        <div class="clear"></div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            2026 ICT Group Project | Platform Analysis: Daraz By TechNova
+        </p>
+    </footer>
+
+</body>
+</html>
